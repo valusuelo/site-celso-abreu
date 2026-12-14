@@ -130,7 +130,6 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .curso { border: 1px solid var(--borda); border-top: 4px solid var(--grafite); border-radius: var(--raio); padding: 1.4rem; }
 .curso b { font-size: 1.35rem; color: var(--grafite); }
 .curso p { color: var(--texto-suave); }
-.grupo-cursos + .grupo-cursos { margin-top: 2.2rem; }
 .vantagens { margin-top: 3rem; }
 .lista-check { list-style: none; display: grid; gap: .7rem; }
 .lista-check li { display: flex; gap: .7rem; align-items: flex-start; }
